@@ -1,0 +1,62 @@
+# ==========================
+# Android Studio / IntelliJ
+# ==========================
+*.iml
+.idea/
+!.idea/codeStyles
+!.idea/runConfigurations
+
+# ==========================
+# Gradle
+# ==========================
+.gradle/
+build/
+**/build/
+local.properties
+
+# ==========================
+# Android
+# ==========================
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB
+*.apk
+*.ap_
+*.aab
+
+# Dex files
+*.dex
+
+# Logs
+*.log
+
+# ==========================
+# Kotlin / Java
+# ==========================
+*.class
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Signing Keys (VERY IMPORTANT)
+# ==========================
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# ==========================
+# Firebase / Secrets
+# ==========================
+secrets.properties
+key.properties
+
+# (Optional)
+# google-services.json
+# Si es un proyecto público y no quieres exponer tu Firebase.

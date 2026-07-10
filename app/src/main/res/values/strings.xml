@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">consumoApi</string>
+    <string name="TVtitulo">Listado de TODOs (API JSONPlaceholder)</string>
+</resources>
